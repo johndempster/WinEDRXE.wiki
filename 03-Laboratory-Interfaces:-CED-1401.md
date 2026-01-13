@@ -12,11 +12,12 @@ Before WinEDR can use these interface units, the CED 1401 device driver (CED1401
 
 3) Ensure that the CED 1401 is switched on, and then reboot your computer.
 
-4) Select **Setup > Laboratory Interface** from the WinEDR main menu
+4) Select **Setup > Laboratory Interface** from the WinEDR main menu. If you have a CED 1401 with standard analog ±5V output voltage range, select **CED 1401 (16bit)(5V)** from the list of laboratory interface options. If you have a CED 1401 with a ±10V output voltage range, select **CED 1401 (16bit)(10V)**.
 
+<img width="339" height="193" alt="Image" src="https://github.com/user-attachments/assets/76a7efeb-5ced-4eef-8bde-64aaa9405a55" />
 
+Inputs & Outputs
 
-If you have a CED 1401 with standard analog ±5V output voltage range, select CED 1401 (16bit)(5V) from the list of laboratory interface options. If you have a CED 1401 with a ±10V output voltage range, select CED 1401 (16bit)(10V).
 
 
 Note.1 Standard CED 1401 Only. Events Inputs 2, 3, and 4 must be connected together and connected to DAC Output 2, to synchronise A/D sampling, D/A waveform generation and digital pulse output for WinEDR’s Seal Test option and recording with stimulus pulse protocols.
