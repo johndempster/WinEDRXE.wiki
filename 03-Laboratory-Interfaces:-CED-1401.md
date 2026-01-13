@@ -16,9 +16,9 @@ Before WinEDR can use these interface units, the CED 1401 device driver (CED1401
 
 <img width="339" height="193" alt="Image" src="https://github.com/user-attachments/assets/76a7efeb-5ced-4eef-8bde-64aaa9405a55" />
 
-Inputs & Outputs
+**Inputs & Outputs**
 
-
+<img width="687" height="892" alt="Image" src="https://github.com/user-attachments/assets/845328b6-6066-44b0-a966-0d1d6d5dd821" />
 
 Note.1 Standard CED 1401 Only. Events Inputs 2, 3, and 4 must be connected together and connected to DAC Output 2, to synchronise A/D sampling, D/A waveform generation and digital pulse output for WinEDR’s Seal Test option and recording with stimulus pulse protocols.
 
