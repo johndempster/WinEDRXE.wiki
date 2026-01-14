@@ -4,7 +4,7 @@ To install the WinEDR program on your computer:
  
 2) Open the Windows Downloads folder, right-click the setup file **WinEDR.Setup.VX.X.X.exe** and select **Run As Administrator**.
 
-3) If necessary, install the the device driver software and support library supplied with the laboratory interface unit / digitiser you wish to use with WinEDR (See Laboratory Interfaces).
+3) If necessary, install the the device driver software and support library supplied with the laboratory interface unit / digitiser you wish to use with WinEDR (See Digitisers).
  
 4) Select **Setup > Laboratory Interface** from the WinEDR main menu and select your digitiser from the list. 
 
