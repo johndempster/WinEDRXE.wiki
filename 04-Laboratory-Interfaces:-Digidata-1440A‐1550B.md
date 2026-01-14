@@ -20,6 +20,10 @@ https://support.moleculardevices.com/s/article/Axon-pCLAMP-10-Electrophysiology-
 
 6) Run WinEDR and select Setup > Laboratory Interface from the main menu to open the Laboratory Interface Setup dialog box. Then select Molecular Devices Digidata 1550 if you have a Digidata 1550, Molecular Devices Digidata 1550A if you have a Digidata 1550A, or Molecular Devices Digidata 1550B if you have a Digidata 1550B from the laboratory interface list.
 
+<img width="434" height="167" alt="Image" src="https://github.com/user-attachments/assets/4f4cc8d4-ed72-4e7d-a339-7daf4eaeaa94" />
+
+Input / Output Connections
+
 
 
 
