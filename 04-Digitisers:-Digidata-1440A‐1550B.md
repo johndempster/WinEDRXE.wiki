@@ -12,25 +12,27 @@ https://support.moleculardevices.com/s/article/Axon-pCLAMP-10-Electrophysiology-
 
 2) If a different version of PCLAMP is currently installed remove it.
 
-3) Install the PCLAMP software.
+3) Install the PCLAMP 10.7.0   software.
 
 4) Reboot the computer.
 
 5) Attach the Digidata interface unit to a USB port and turn it on.
 
-6) Run WinEDR and select Setup > Laboratory Interface from the main menu to open the Laboratory Interface Setup dialog box. Then select Molecular Devices Digidata 1550 if you have a Digidata 1550, Molecular Devices Digidata 1550A if you have a Digidata 1550A, or Molecular Devices Digidata 1550B if you have a Digidata 1550B from the laboratory interface list.
+6) Run WinEDR and select Setup > Laboratory Interface from the main menu to open the Laboratory Interface Setup dialog box. Then select your Digidata device from the Laboratory Interface list: Molecular Devices Digidata 1440, Molecular Devices Digidata 1550B, etc.
 
 <img width="434" height="167" alt="Image" src="https://github.com/user-attachments/assets/4f4cc8d4-ed72-4e7d-a339-7daf4eaeaa94" />
 
-Input / Output Connections
+**Input / Output Connections**
 
+Signal input and output connections are made via the BNC sockets on the front of the Digidata 1440A digitiser unit.
 
+<img width="581" height="882" alt="Image" src="https://github.com/user-attachments/assets/66dcbd41-f67b-4596-af83-c82402b8efb1" />
 
+**Notes.**
 
-Notes.
 a) The HumSilencer feature of the Digidata 1550A and B is not currently supported by WinEDR
 
 b) When a recording is sweep manually terminated (by the user clicking the Stop button in the Record to Disk window) while WinEDR is waiting for an external START trigger pulse in the Ext Triggered recording mode, an additional trigger pulse must be applied to the Digidata START input to terminate recording.
+
 c) Support for analog input channel re-mapping (in the AI Ch. column of the Input Channels table in the Input Channels & Amplifier Setup dialog box) is limited. Recording channels can only be remapped to HIGHER analog input numbers. 
-Signal input / output connections 
-Signal input and output connections are made via the BNC sockets on the front of the Digidata 1440A digitiser unit.
+
