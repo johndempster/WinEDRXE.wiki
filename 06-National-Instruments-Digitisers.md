@@ -28,7 +28,7 @@ Signal input and output from National Instruments PCI cards are made via 68 pin 
 
 <img width="708" height="838" alt="Image" src="https://github.com/user-attachments/assets/ec80fc17-644a-430a-9fc8-704f406ef78a" />
 
-Note 1. An active-high TTL pulse on this input triggers the start a stimulus program which has been set up with the External Stimulus Trigger = Y option. The trigger signal is applied to PFI0 when the NIDAQ-MX interface library is in use (Laboratory Interface Card = National Instruments (NIDAQ-MX) and PFI1 when the Traditional NIDAQ interface library (for Lab-PC/1200 cards only) is in use (Laboratory Interface Card = National Instruments (NIDAQ) 
+Note 1. An active-high TTL pulse on this input triggers the start a stimulus program which has been set up with the External Stimulus Trigger = Y option. The trigger signal is applied to PFI0 when the NIDAQ-MX interface library is in use (Laboratory Interface Card = National Instruments (NIDAQ-MX).
 
 **USB-6000 to USB-6005 Devices**
 
