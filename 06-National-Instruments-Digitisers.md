@@ -10,13 +10,13 @@ https://www.ni.com/en/support/downloads/drivers/download.ni-daq-mx.html
 
 and click DOWNLOAD to download and install the drivers.
 
-2) Run National Instruments > Measurement & Automation Explorer from the Windows Programs menu. You should find the card listed under Devices & Interfaces.  Note the Device number (Dev1, Dev2 etc.) of the card.
+2) Run **National Instruments > Measurement & Automation Explorer** from the Windows Programs menu. You should find the card listed under Devices & Interfaces.  Note the Device number (Dev1, Dev2 etc.) of the card.
 
 <img width="467" height="277" alt="Image" src="https://github.com/user-attachments/assets/44e7b9aa-f045-421b-a123-b8b61d95deec" />
 
-3) Right-click over the device and select **Self Test** to check that the device is functioning correctly. 
+Right-click over the device and select **Self Test** to check that the device is functioning correctly. 
 
-4) Select Setup > Laboratory Interface from the WinEDR main menu to open the Laboratory Interface Setup dialog box then select National Instruments (NIDAQ-MX) from the list of labo0ratory interface options. Select the device number of the card listed in the NI Devices & Interfaces list from the Device list (usually Dev1 if only one card is installed).
+3) Select **Setup > Laboratory Interface** from the WinEDR main menu to open the Laboratory Interface Setup dialog box then select National Instruments (NIDAQ-MX) from the list of labo0ratory interface options. Select the device number of the card listed in the NI Devices & Interfaces list from the Device list (usually Dev1 if only one card is installed).
 
 <img width="341" height="191" alt="Image" src="https://github.com/user-attachments/assets/c2ca2655-8d10-47bf-b51f-7812f790de11" />
 
@@ -33,6 +33,10 @@ Note 1. An active-high TTL pulse on this input triggers the start a stimulus pro
 **USB-6000 to USB-6005 Devices**
 
 The input/output connections for the low cost USB 6000-6005 devices are:
+
+<img width="586" height="506" alt="Image" src="https://github.com/user-attachments/assets/d4e49524-e5c6-425f-af2a-b99cbad465bb" />
+
+
 
 
 
