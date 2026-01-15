@@ -18,10 +18,11 @@ and click DOWNLOAD to download and install the drivers.
 
 4) Select Setup > Laboratory Interface from the WinEDR main menu to open the Laboratory Interface Setup dialog box then select National Instruments (NIDAQ-MX) from the list of labo0ratory interface options. Select the device number of the card listed in the NI Devices & Interfaces list from the Device list (usually Dev1 if only one card is installed).
 
+<img width="341" height="191" alt="Image" src="https://github.com/user-attachments/assets/c2ca2655-8d10-47bf-b51f-7812f790de11" />
 
+Set the **A/D Input** mode to **Differential** unless you wish to use the **SE (Singled Ended)** input mode to digitise more than 8 analog input channels (if the device supports this). If you are using a BNC-2090 BNC input/output box, ensure that the SE/DI switches match WinEDR's A/D Input mode setting.
 
-8)Set the A/D Input mode. If you are using a BNC-2110 or BNC-2090 input/output box, select Differential.  (Note. The SE/DI switches on a BNC 2090 panel must be set to DI ) If you are using a Lab-PC or 1200 series card, set the A/D Input mode to Single Ended (RSE).
+**Input/Output Connections**
 
+Signal input and output from National Instruments PCI cards are made via 68 pin sockets on the rear of the card attached to BNC socket input/output panels (BNC-2110 or BNC-2090 ) or screw terminal panels by appropriate shielded cables available from National Instruments. USB Devices either have BNC connectors or screw terminals depending upon model.
 
-Signal input / output connections
-Signal input and output from National Instruments PCI cards are made via 68 pin sockets on the rear of the card attached to BNC socket input/output panels (BNC-2110 or BNC-2090 ) or screw terminal panels by appropriate shielded cables available from National Instruments. 
