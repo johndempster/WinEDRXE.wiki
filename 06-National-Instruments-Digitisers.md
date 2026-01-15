@@ -26,3 +26,14 @@ Set the **A/D Input** mode to **Differential** unless you wish to use the **SE 
 
 Signal input and output from National Instruments PCI cards are made via 68 pin sockets on the rear of the card attached to BNC socket input/output panels (BNC-2110 or BNC-2090 ) or screw terminal panels by appropriate shielded cables available from National Instruments. USB Devices either have BNC connectors or screw terminals depending upon model.
 
+<img width="708" height="838" alt="Image" src="https://github.com/user-attachments/assets/ec80fc17-644a-430a-9fc8-704f406ef78a" />
+
+Note 1. An active-high TTL pulse on this input triggers the start a stimulus program which has been set up with the External Stimulus Trigger = Y option. The trigger signal is applied to PFI0 when the NIDAQ-MX interface library is in use (Laboratory Interface Card = National Instruments (NIDAQ-MX) and PFI1 when the Traditional NIDAQ interface library (for Lab-PC/1200 cards only) is in use (Laboratory Interface Card = National Instruments (NIDAQ) 
+
+**USB-6000 to USB-6005 Devices**
+
+The input/output connections for the low cost USB 6000-6005 devices are:
+
+
+
+
