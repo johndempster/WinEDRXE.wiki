@@ -12,7 +12,7 @@ and download the **Drivers March 2014** zip file. Unzip the files to a folder th
 
 3) If you have an EPC-9 or EPC-10 patch clamp locate the calibration files SCALE-nnnnn.EPC and CFAST-nnnnn.EPC (where nnnn is your patch clamp serial number) and copy them to the WinEDR program folder (c:\program files\WinEDR).
 
-4) Run WinEDR and select from the main menu Setup > Laboratory Interface to open the Laboratory Interface Setup dialog box. Then select your device from the list (Heka EPC-10, Heka EPC-10plus, Heka EPC-10-USB, Heka EPC-9, Heka ITC-16,  Heka ITC-18, Heka ITC-1600, Heka LIH-88).
+4) Run WinEDR and select from the main menu **Setup > Laboratory Interface** to open the Laboratory Interface Setup dialog box. Then select your device from the list (Heka EPC-10, Heka EPC-10plus, Heka EPC-10-USB, Heka EPC-9, Heka ITC-16,  Heka ITC-18, Heka ITC-1600, Heka LIH-88).
 
 <img width="418" height="151" alt="Image" src="https://github.com/user-attachments/assets/9cbaf97f-5c67-4569-9423-912d10c34f64" />
 
