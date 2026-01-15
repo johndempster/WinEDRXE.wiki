@@ -14,7 +14,9 @@ and download the **Drivers March 2014** zip file. Unzip the files to a folder th
 
 4)Run WinEDR and select from the main menu Setup > Laboratory Interface to open the Laboratory Interface Setup dialog box. Then select your device from the list (Heka EPC-10, Heka EPC-10plus, Heka EPC-10-USB, Heka EPC-9, Heka ITC-16,  Heka ITC-18, Heka ITC-1600, Heka LIH-88).
 
+<img width="418" height="151" alt="Image" src="https://github.com/user-attachments/assets/9cbaf97f-5c67-4569-9423-912d10c34f64" />
 
+5) EPC-9/10 Panel Connections: If you have an EPC-9 or EPC-10 patch clamp, connect a BNC cable between Filter 2 and A/D Input 0.
+   
+6) Instrutech ITC-16/18: I/O Panel Connections
 
-5)EPC-9/10 Panel Connections: If you have an EPC-9 or EPC-10 patch clamp, connect a BNC cable between Filter 2 and A/D Input 0.   
-6)Instrutech ITC-16/18: I/O Panel Connections
