@@ -2,6 +2,7 @@ Tecella LLC (www.tecella.com)
 
 The Tecella Pico, Triton and Triton+ are USB based computer controlled patch clamp/digitiser units. The Pico is a single-channel patch clamp and the Triton (8 channels) and Triton+ (16 channels) are multi-channel devices.
 
+<img width="426" height="191" alt="Image" src="https://github.com/user-attachments/assets/f3d1b5f7-e361-45b2-99d5-7ab55b68b8b2" />
 
 **Software installation**
 
