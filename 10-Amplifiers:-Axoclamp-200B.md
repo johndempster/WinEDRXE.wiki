@@ -1,0 +1,5 @@
+The Axon (now Molecular Devices) Axopatch 200A&B patch clamps provide gain and current-/voltage-clamp operating mode information via gain and mode telegraph outputs on the rear panel of the amplifier. Up to 4 Axopatch 200 patch clamps can be supported. 
+
+For each Axopatch 200 in use, connections must be made between the Scaled Output, 10 Vm and I Output signal output channels, Gain and Mode telegraph channels, and the analogue inputs of the laboratory interface. A connection must also be established between an analogue output and the Axopatch 200 Command Input.
+
+In voltage-clamp mode, the Scaled Output channel monitors the current signal and the 10 Vm provides the cell membrane potential. In current-clamp mode, the Scaled Output switches to membrane potential and the I Output output is monitored for the current. The current- voltage-clamp mode switching between the 10 Vm and I Output outputs can be accomplished either by physically changing the signal cable attachments or by reassigning analogue inputs using software.
