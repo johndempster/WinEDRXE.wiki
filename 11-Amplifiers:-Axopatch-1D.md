@@ -1,6 +1,7 @@
 The Axon (now Molecular Devices) Axopatch 1D patch clamps provide gain and current-/voltage-clamp operating mode information via a gain telegraph output on the rear panel of the amplifier. Up to 4 Axopatch 1D patch clamps can be supported.
 
-<img width="703" height="482" alt="Image" src="https://github.com/user-attachments/assets/0171cf49-f933-4821-ab1a-9e569c59685e" />
+<img width="747" height="400" alt="Image" src="https://github.com/user-attachments/assets/84a6f90f-f9e6-407b-8e82-f731d331dc27" />
+
 
 **Input/Output Connections**
 
