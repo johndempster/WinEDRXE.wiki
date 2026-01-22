@@ -1,4 +1,7 @@
-he A-M Systems AMS-2400 patch clamps provide gain and current-/voltage-clamp operating mode information via gain and mode telegraph outputs on the rear panel of the amplifier. Up to 4 AMS-2400 patch clamps can be supported.
+
+https://www.a-msystems.com/p-301-model-2400-patch-clamp-amplifier.aspx
+
+The A-M Systems AMS-2400 patch clamps provide gain and current-/voltage-clamp operating mode information via gain and mode telegraph outputs on the rear panel of the amplifier. Up to 4 AMS-2400 patch clamps can be supported.
 
 **Input / Output Connections**
 
@@ -14,5 +17,9 @@ Select **Setup > Input Channels & Amplifiers** from the WinEDR main menu and sel
 
 <img width="472" height="712" alt="Image" src="https://github.com/user-attachments/assets/4b9d6f99-d091-4230-ba75-4e1fe85227ba" />
 
-When the AMS-2400 is switched between voltage- and current-clamp mode the **Fixed Vm** and **Fixed Im** channels are automatically routed to WinEDR signal channel Ch.1.
+Note. In voltage-clamp mode, the AMS-2400 **Mode Output** channel provides the current signal and the **Fixed Vm** output provides the cell membrane potential. In current-clamp mode, **Mode Output** switches to membrane potential and the **Fixed Im** output must be monitored for the current. WinEDR's input channel #1 is automatically switched between digitiser channel AI1 and the AI channel selected for **Fixed Im** (usually AI4) when the patch clamp is switched between voltage- and current-clamp mode. 
+
+**Multiple AMS-2400 amplifiers.**
+
+Up to four AMS-2400 amplifiers can be defined as Amplifiers #1-#4. Note that, due to limitations in the number of available digitiser AI channels it may be necessary to disable software-switching of Fixed Vm/Fixed Im and physically switch the cables and/or disable Gain or Mode telegraph channels (by setting the telegraph channel's AI input to  OFF. 
 
