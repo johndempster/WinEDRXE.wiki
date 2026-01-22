@@ -14,7 +14,6 @@ In voltage-clamp mode, the **Mode Output** channel monitors the current signal a
 Select **Setup > Input Channels & Amplifiers** from the WinEDR main menu and select AMS-2400  as the amplifier type on the Amplifier #1 page of the Input Channels & Amplifiers Setup dialog box, as shown below.
 
 <img width="465" height="717" alt="Image" src="https://github.com/user-attachments/assets/c5719be8-c377-4e26-9fe4-6d67fbc73546" />
-
 <img width="472" height="712" alt="Image" src="https://github.com/user-attachments/assets/4b9d6f99-d091-4230-ba75-4e1fe85227ba" />
 
 Note. In voltage-clamp mode, the AMS-2400 **Mode Output** channel provides the current signal and the **Fixed Vm** output provides the cell membrane potential. In current-clamp mode, **Mode Output** switches to membrane potential and the **Fixed Im** output must be monitored for the current. WinEDR's input channel #1 is automatically switched between digitiser channel AI1 and the AI channel selected for **Fixed Im** (usually AI4) when the patch clamp is switched between voltage- and current-clamp mode. 
