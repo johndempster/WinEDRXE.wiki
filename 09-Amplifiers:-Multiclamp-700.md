@@ -1,6 +1,4 @@
-Molecular Devices (moldev.com)
-
-<img width="1128" height="431" alt="Image" src="https://github.com/user-attachments/assets/ea378da8-357f-4465-90e1-bda2df4cfcbd" />
+https://www.moleculardevices.com/sites/default/files/en/assets/data-sheets/dd/cns/multiclamp-700b-microelectrode-amplifier.pdf
 
 Molecular Devices Multiclamp 700A or 700B patch clamps are controlled via the Multiclamp Commander control panel software supplied with the amplifiers which can be used to set current and voltage channel gain and voltage/current-clamp mode. Each Multiclamp 700 supports two separate amplifiers (Channel 1 and Channel 2) which requires two WinEDR amplifier channels to be defined. 
 
