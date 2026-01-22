@@ -4,7 +4,7 @@ he A-M Systems AMS-2400 patch clamps provide gain and current-/voltage-clamp ope
 
 For each AMS-2400 in use, connections must be made between the **Mode Output**, **Fixed Vm** and **Fixed Im** signal output channels, **Gain** and **Mode** telegraph channels, and the analogue inputs of the laboratory interface. A connection must also be established between an analogue output and the AMS-2400 **Command Input**.
 
-<img width="782" height="352" alt="Image" src="https://github.com/user-attachments/assets/fd903ba7-6dd0-4c45-8e0b-2599b0856a3b" />
+<img width="777" height="111" alt="Image" src="https://github.com/user-attachments/assets/e24ba4be-5ec7-4635-990b-25f9509ad84a" />
 
 In voltage-clamp mode, the **Mode Output** channel monitors the current signal and **Fixed Vm** provides the cell membrane potential. In current-clamp mode, the **Mode Output** switches to membrane potential and **Fixed Im** output is monitored for the current. The current- voltage-clamp mode switching between the **Fixed Vm** and **Fixed Im** outputs can be accomplished either by physically changing the signal cable attachments or by reassigning analogue inputs using software.
 
