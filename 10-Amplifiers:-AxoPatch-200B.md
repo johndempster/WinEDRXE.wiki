@@ -1,8 +1,7 @@
 
+https://www.moleculardevices.com/sites/default/files/en/assets/data-sheets/dd/cns/axon-axopatch-200b-microelectrode-amplifier.pdf
 
 The Axon (now Molecular Devices) Axopatch 200A&B patch clamps provide gain and current-/voltage-clamp operating mode information via gain and mode telegraph outputs on the rear panel of the amplifier. Up to 4 Axopatch 200 patch clamps can be supported.
-
-<img width="450" height="158" alt="Image" src="https://github.com/user-attachments/assets/a96e62e1-d112-488d-8375-c04887e908a3" />
 
 **Input/Output Connections**
 
