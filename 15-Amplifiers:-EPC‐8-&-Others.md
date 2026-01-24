@@ -7,3 +7,9 @@ Two digitiser analog input channels (AI0, AI1) are required to digitise the cell
 The required primary and secondary input channel, command voltage output, gain and mode telegraph signals connections for amplifiers currently supported by WinEDR are shown below.
 
 <img width="885" height="892" alt="Image" src="https://github.com/user-attachments/assets/5c2e5bc6-d282-4bd5-88d5-b43eccd05106" />
+
+Configuring WinEDR Amplifier Support 
+
+Select Setup > Input Channels & Amplifiers from the WinEDR main menu to open the Input Channels & Amplifiers Setup dialog box and select your type of amplifier from as Amplifier#1.
+
+
