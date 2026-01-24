@@ -34,7 +34,8 @@ If your amplifier is not specifically supported by WinEDR, current and voltage s
 
 **Note 3.** The Heka EPC-8 gain and mode telegraphs are TTL digital signals provided via a 50 way IDC ribbon cable on the rear of the EPC-8. The signals in the table below must be connected to the digital inputs of the laboratory interface.
 
-Heka EPC-8 Digital gain telegraph connections
+<img width="836" height="132" alt="Image" src="https://github.com/user-attachments/assets/f0b07281-9a44-42a7-b11b-830256ae2da1" />
+
 
 
 Note 4. WPI EVC-4000 command voltage input (on rear panel) is common for amplifiers #1-#4 is connected to AO Ch.0
