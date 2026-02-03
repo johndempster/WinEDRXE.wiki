@@ -1,3 +1,5 @@
+## CED 1401 Series
+
 Cambridge Electronic Design Ltd. (www.ced.co.uk)
 
 The CED 1401 series consists of an external microprocessor-controlled programmable laboratory interface units attached to the PC via a digital interface card or USB. There are 4 main types of CED 1401 in common use - CED 1401, CED 1401-plus, CED Micro-1401 and CED Power-1401. They are all fully supported WinEDR with the exception that only 4 analog input channels are available on the Micro1401 and that the maximum sampling rate and number of samples/sweep for the standard CED 1401 is substantially less than the others.
