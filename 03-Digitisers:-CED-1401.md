@@ -48,3 +48,39 @@ and save the file.
 
 **Standard CED 1401** The performance of the original CED 1401 interface unit is very limited compared to later models. The number of samples/record is limited to a total of 8192 and the achievable sampling rate when stimulus pulses are being generated is limited to a maximum of around 20 kHz divided by the number of channels. In some circumstances, the sampling rate set by WinEDR can exceed the capabilities of the standard 1401, resulting in samples between mixed up between channels. This problem can be resolved by reducing the number of samples per record or by increasing the duration of the recording sweep. The CED 1401 ISA card default I/O port addresses are at 300H. Check that these do not conflict with other cards within the computer. The CED 1401 also makes use of DMA channel 1 and an IRQ channel (IRQ2). These may also conflict with other cards. Some standard 1401 appear to fail the DMA (direct memory access) test in TRY1401W and this also causes problems when running WinEDR. If this error occurs, disable the DMA channel, by clicking on the CED 1401 icon within the Windows Control Panel and un-checking the Enable DMA transfers check box.
 
+## Digidata 1440A-1550B
+
+Molecular Devices Corporation ([www.moleculardevices.com](http://www.moleculardevices.com/))
+
+The Molecular Devices Digidata 1440A - 1550B range of interfaces consists of self-contained, mains-powered digitiser units with BNC I/O sockets attached to the host computer via a USB 2.0 port. They support sampling rates up to 500 kHz (16 bit resolution) on up to 8 channels. They have a fixed input and output voltage range of +/-10V and support 8 analog and 8 digital output channels.
+
+Software Installation
+
+WinEDR uses Molecular Device's software libraries (AxDD1550.DLL, AxDD1550B.DLL or AxDD1550A.DLL) and device drivers for the Digidata 1440-1550 Series installed with the PCLAMP 10.7.0 (or earlier) software package. (NOTE. Currently (Jan 2026) WinEDR is incompatible with the PCLAMP 11 and later Digidata drivers, resulting in program crashes and failure to detect the Digidata device.)
+
+Download the installation file for PCLAMP 10.7.0 from
+https://support.moleculardevices.com/s/article/Axon-pCLAMP-10-Electrophysiology-Data-Acquisition-Analysis-Software-Download-Page
+
+If a different version of PCLAMP is currently installed remove it.
+
+Install the PCLAMP 10.7.0 software.
+
+Reboot the computer.
+
+Attach the Digidata interface unit to a USB port and turn it on.
+
+Run WinEDR and select Setup > Laboratory Interface from the main menu to open the Laboratory Interface Setup dialog box. Then select your Digidata device from the Laboratory Interface list: Molecular Devices Digidata 1440, Molecular Devices Digidata 1550B, etc.
+
+Image
+Input / Output Connections
+
+Signal input and output connections are made via the BNC sockets on the front of the Digidata 1440A digitiser unit.
+
+Image
+Notes.
+
+a) The HumSilencer feature of the Digidata 1550A and B is not currently supported by WinEDR
+
+b) When a recording is sweep manually terminated (by the user clicking the Stop button in the Record to Disk window) while WinEDR is waiting for an external START trigger pulse in the Ext Triggered recording mode, an additional trigger pulse must be applied to the Digidata START input to terminate recording.
+
+c) Support for analog input channel re-mapping (in the AI Ch. column of the Input Channels table in the Input Channels & Amplifier Setup dialog box) is limited. Recording channels can only be remapped to HIGHER analog input numbers.
