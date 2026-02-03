@@ -88,7 +88,7 @@ b) When a recording is sweep manually terminated (by the user clicking the Stop 
 
 c) Support for analog input channel re-mapping (in the AI Ch. column of the Input Channels table in the Input Channels & Amplifier Setup dialog box) is limited. Recording channels can only be remapped to HIGHER analog input numbers. 
 
-## Heka and Instrutech
+## Heka or Instrutech
  
 Heka Electronik GmbH (www.heka.com)
 
