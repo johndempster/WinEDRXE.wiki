@@ -39,6 +39,9 @@ The amplifier gain (current channel gain in voltage-clamp mode, voltage channel 
 
 **Test Pulses**
 
+
+
+
 The analog output channel(s) to which the test pulse is applied is indicated in the Send Pulse To list of check boxes. Selecting an amplifier in the Amplifier selection box, automatically selects the output channel connected to the amplifier stimulus command input. The test pulse output can be routed to a different output channel (or to additional channels) by ticking the required channels.
 Cell holding voltage and test pulses
 You can control the holding voltage applied to the cell and the amplitude and duration of a test voltage pulse by selecting one of three available test pulses (Pulse #1, #2, #3).
