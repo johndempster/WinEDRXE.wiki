@@ -71,12 +71,14 @@ Note. If Ga, Gm and Cm are to be estimated correctly, the patch clamp’s pip
 
 
 
-The **Sweeps Averaged** setting determines the number of test pulse sweeps averaged to calculate the displayed pipette and cell parameters (Rpipette, Rm, Gm, Cm, Ra, Ga) . Values can range from 1 (no averaging) to 10 (averaging of the 10 most recent test pulses).
+The **Sweeps Averaged** setting determines the number of test pulse sweeps averaged to calculate the displayed pipette and cell parameters (Rpipette, Rm, Gm, Cm, Ra, Ga) . Values can range from 1 (no averaging) to 10 (averaging of the 10 most recent test pulses). Click the **Reset Avg.** button to manually reset the averaging counter.
 
 Clicking the **Save to Log** button saves the current Pipette or Cell readings to the log file.
 
 **Zap**
 
 Click the **Zap button** to apply a single voltage pulse of amplitude and duration defined in the **Amplitude** and **Pulse Width** boxes. A large zap pulse can be used to perforate the cell membrane in a cell-attached patch to form a whole-cell path.
+
+<img width="102" height="138" alt="Image" src="https://github.com/user-attachments/assets/af716b70-8106-4dff-a3a1-321429be1e61" />
 
 
