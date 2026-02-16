@@ -49,20 +49,34 @@ The analog output channel(s) to which the test pulse is applied is indicated in 
 
 A readout of the cell membrane holding current and voltage, and test pulse amplitude, appears at the bottom of the monitor window. 
 
+<img width="405" height="247" alt="Image" src="https://github.com/user-attachments/assets/e14d9540-a338-4f25-95b6-9fa79040a423" />
 
-Clicking the Save to Log button saves the current Pipette or Cell readings to the log file.
+
 During initial formation of a giga-seal, the Pipette option displays pipette resistance, computed from 
 
-where Vpulse and Ipulse are the steady-state voltage and current pulse amplitudes. The Cell (G) page displays the cell membrane conductance, Gm, capacity, Cm, and access conductance, Ga, and the Cell (R) page displays the cell membrane resistance, Rm, (1/Gm) capacity, Cm, and access resistance, Ra, (1/Ga). Gm, Cm, and Ga are computed from 
+Rpipette = Vpulse / Ipulse
 
+where Vpulse and Ipulse are the steady-state voltage and current pulse amplitudes. 
 
-where I0 is the initial current at the start of the capacity transient and  is the exponential time constant of decay of the capacitance current (See Gillis, 1995, for details). I0 ican be estimated either The Ga estimate from option determines how I0 is estimated (Peak: I0 estimated from the peak current of the capacity transient. Exp. Amp.: I0 estimated from amplitude of the fitted exponential at the start of the voltage step.
+The **Cell (G)** page displays the cell membrane conductance, Gm, capacity, Cm, and access conductance, Ga, and the **Cell (R)** page displays the cell membrane resistance, Rm, (1/Gm) capacity, Cm, and access resistance, Ra, (1/Ga). Gm, Cm, and Ga are computed from 
+
+Ga = I0 / Vpulse
+
+Gm = Ipulse / ( Vpulse - Ipulse / Ga )
+
+Cm = Tau x ( Ga + Gm )
+
+where **I0** is the initial current at the start of the capacity transient and **Tau** is the exponential time constant of decay of the capacitance current (See Gillis, 1995, for details). The **Ga estimate from** options determines how I0 is estimated - **Peak:** I0 is estimated from the peak current of the capacity transient. **Exp. Amp.:** I0 is estimated from amplitude of the fitted exponential at the start of the voltage step.
 Note. If Ga, Gm and Cm are to be estimated correctly, the patch clamp’s pipette series resistance compensation and capacity current cancellation features must be turned off.
 
-Sweeps Averaged
-The Sweeps Averaged setting determines the number of test pulse sweeps averaged to calculate the displayed pipette and cell parameters (Rpipette, Rm, Gm, Cm, Ra, Ga) . Values can range from 1 (no averaging) to 10 (averaging of the 10 most recent test pulses).
 
-Zap
-Clicking the Zap button to apply a single voltage pulse of amplitude and duration defined in the Amplitude and Pulse Width boxes. A zap pulse can be used to perforate the cell membrane in a cell-attached patch to form a whole-cell path.
+
+The **Sweeps Averaged** setting determines the number of test pulse sweeps averaged to calculate the displayed pipette and cell parameters (Rpipette, Rm, Gm, Cm, Ra, Ga) . Values can range from 1 (no averaging) to 10 (averaging of the 10 most recent test pulses).
+
+Clicking the **Save to Log** button saves the current Pipette or Cell readings to the log file.
+
+**Zap**
+
+Click the **Zap button** to apply a single voltage pulse of amplitude and duration defined in the **Amplitude** and **Pulse Width** boxes. A large zap pulse can be used to perforate the cell membrane in a cell-attached patch to form a whole-cell path.
 
 
