@@ -7,12 +7,11 @@ To open the monitor/seal test module, select **Record > Pipette Seal Test / Sign
 An oscilloscope trace showing the current signal on each input channel is displayed.
 
 
-nput Channel Display
-The number of analogue input channels displayed can be set using the No. Channels box. 
+**Input Channel Display** The number of analogue input channels displayed can be set using the No. Channels box. 
 
-This is set by default to the number of channels available from each amplifier defined in WinWCP's Input Channels & Amplifiers table. 
-Amplifiers
-The Amplifier selection box indicates which amplifier is currently selected for seal test and the current and voltage input channels being monitored. If two or more amplifiers are in use the seal test can be switched between amplifiers by selecting Amplifier #1, #2 etc. (See Amplifiers)
+This is set by default to the number of channels available from each amplifier defined in WinEDR's Input Channels & Amplifiers table.
+ 
+**Amplifiers** The Amplifier selection box indicates which amplifier is currently selected for seal test and the current and voltage input channels being monitored. If two or more amplifiers are in use the seal test can be switched between amplifiers by selecting Amplifier #1, #2 etc. (See Amplifiers)
 
 its current and voltage channels are enabled in the display or all of the available channels can be displayed by ticking the Display All Channels option.
 
