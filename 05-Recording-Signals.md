@@ -9,17 +9,13 @@ An oscilloscope trace showing the current signal on each input channel is displa
 <img width="716" height="697" alt="Image" src="https://github.com/user-attachments/assets/3969fd13-b70d-44e8-81ac-5d663b19c34b" />
 
 
-**Input Channel Display** The number of analogue input channels displayed can be set using the No. Channels box. 
+**Input Channel Display** 
+
+The number of analogue input channels displayed can be set using the No. Channels box. 
 
 <img width="206" height="60" alt="Image" src="https://github.com/user-attachments/assets/7ec11d96-4dc6-4b68-9125-30bb9802fbcd" />
 
-
-
 This is set by default to the number of channels available from each amplifier defined in WinEDR's Input Channels & Amplifiers table.
- 
-**Amplifiers** The Amplifier selection box indicates which amplifier is currently selected for seal test and the current and voltage input channels being monitored. If two or more amplifiers are in use the seal test can be switched between amplifiers by selecting Amplifier #1, #2 etc. (See Amplifiers)
-
-<img width="207" height="111" alt="Image" src="https://github.com/user-attachments/assets/8f1d07bb-ef37-41ab-bde6-f3214ac8e0fc" />
 
 its current and voltage channels are enabled in the display or all of the available channels can be displayed by ticking the Display All Channels option.
 
@@ -30,11 +26,19 @@ The vertical display magnification is automatically adjusted to maintain a visib
 <img width="98" height="30" alt="Image" src="https://github.com/user-attachments/assets/417e8e93-0a30-4792-abdc-cb1ffa2a14d0" />
 
  allowing the vertical magnification for each channel to be expanded to a selected region by moving the mouse to the upper limit of the region, pressing the left mouse button, drawing a rectangle to indicate the region and releasing the mouse button. The vertical magnification can also be adjusted using the  + -  buttons at the right edge of each plot.
+ 
+**Amplifiers** 
 
-Amplifiers
 The Amplifier selection box indicates which amplifier is currently selected for seal test and the current and voltage input channels being monitored. If two or more amplifiers are in use the seal test can be switched between amplifiers by selecting Amplifier #1, #2 etc. (See Amplifiers)
-The amplifier voltage/current- clamp mode is indicated by the Clamp Mode options. (When mode telegraphs are operational for the amplifier these indicate the actual state of the amplifier. When telegraph information is not available the Vclamp and Iclamp buttons must be set by the user to the amplifier clamp mode.)
-The amplifier gain (current channel gain in voltage-clamp mode, voltage channel gain in current-clamp mode) is indicated in the Amplifier Gain box. When gain telegraphs are operational these indicate the actual state of the amplifier. When telegraph information is not available the current gain setting is entered here by the user.
+
+<img width="251" height="237" alt="Image" src="https://github.com/user-attachments/assets/2eb691c7-6f78-413e-a930-7095e53f2877" />
+
+The amplifier voltage- /current-clamp mode is indicated by the **Clamp Mode** options. (When mode telegraphs are operational for the amplifier these indicate the actual state of the amplifier. When telegraph information is not available the **Vclamp** and **Iclamp** buttons must be set by the user to the amplifier clamp mode.)
+
+The amplifier gain (current channel gain in voltage-clamp mode, voltage channel gain in current-clamp mode) is indicated in the **Amplifier Gain** box. When gain telegraphs are operational these indicate the actual state of the amplifier. When telegraph information is not available the current gain setting is entered here by the user.
+
+**Test Pulses**
+
 The analog output channel(s) to which the test pulse is applied is indicated in the Send Pulse To list of check boxes. Selecting an amplifier in the Amplifier selection box, automatically selects the output channel connected to the amplifier stimulus command input. The test pulse output can be routed to a different output channel (or to additional channels) by ticking the required channels.
 Cell holding voltage and test pulses
 You can control the holding voltage applied to the cell and the amplitude and duration of a test voltage pulse by selecting one of three available test pulses (Pulse #1, #2, #3).
