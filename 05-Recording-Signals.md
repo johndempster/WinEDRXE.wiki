@@ -1,4 +1,4 @@
-##Pipette Seal Test
+## Pipette Seal Test
 
 You can monitor the signals appearing on each channel using the signal monitor/pipette seal test module which provides a real-time oscilloscope display and digital readout of the signal levels on the cell membrane current and voltage channels. A test pulse can also be generated for monitoring pipette resistance in patch clamp experiments.
 
