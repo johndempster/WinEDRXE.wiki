@@ -6,16 +6,28 @@ To open the monitor/seal test module, select **Record > Pipette Seal Test / Sign
 
 An oscilloscope trace showing the current signal on each input channel is displayed.
 
+<img width="716" height="697" alt="Image" src="https://github.com/user-attachments/assets/3969fd13-b70d-44e8-81ac-5d663b19c34b" />
+
 
 **Input Channel Display** The number of analogue input channels displayed can be set using the No. Channels box. 
+
+<img width="206" height="60" alt="Image" src="https://github.com/user-attachments/assets/7ec11d96-4dc6-4b68-9125-30bb9802fbcd" />
+
+
 
 This is set by default to the number of channels available from each amplifier defined in WinEDR's Input Channels & Amplifiers table.
  
 **Amplifiers** The Amplifier selection box indicates which amplifier is currently selected for seal test and the current and voltage input channels being monitored. If two or more amplifiers are in use the seal test can be switched between amplifiers by selecting Amplifier #1, #2 etc. (See Amplifiers)
 
+<img width="207" height="111" alt="Image" src="https://github.com/user-attachments/assets/8f1d07bb-ef37-41ab-bde6-f3214ac8e0fc" />
+
 its current and voltage channels are enabled in the display or all of the available channels can be displayed by ticking the Display All Channels option.
 
+<img width="155" height="31" alt="Image" src="https://github.com/user-attachments/assets/c0b9776b-c81d-4143-8440-e2a10d8ac6be" />
+
 The vertical display magnification is automatically adjusted to maintain a visible image of the test pulse within the display area. Automatic scaling can be disabled by un-checking the Auto scale check box. Auto scale can be toggled on/off using the F6 key.
+
+<img width="98" height="30" alt="Image" src="https://github.com/user-attachments/assets/417e8e93-0a30-4792-abdc-cb1ffa2a14d0" />
 
  allowing the vertical magnification for each channel to be expanded to a selected region by moving the mouse to the upper limit of the region, pressing the left mouse button, drawing a rectangle to indicate the region and releasing the mouse button. The vertical magnification can also be adjusted using the  + -  buttons at the right edge of each plot.
 
