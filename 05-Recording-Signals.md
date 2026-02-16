@@ -81,9 +81,7 @@ Click the **Zap button** to apply a single voltage pulse of amplitude and durat
 
 ## Recording Signals
 
-To make a recording of signals from your experiment, select **Record > Record to disk**
-
-to open the recording window. The display area of the screen acts like a digital oscilloscope, displaying live traces of the incoming analogue signals. 
+To make a recording of signals from your experiment, select **Record > Record to disk** to open the recording window. The display area of the screen acts like a digital oscilloscope, displaying live traces of the incoming analogue signals. 
 
 <img width="888" height="917" alt="Image" src="https://github.com/user-attachments/assets/8d209720-fe52-4f3f-91b1-5fa6d4bbf729" />
 
@@ -98,5 +96,30 @@ Individual channels can be added/removed from the display by ticking/unticking t
 Low- and high-pass filtering can be applied to the displayed trace by ticking the Low Pass or High Pass Display Filter options. The half-power cut-off frequency of each filter can be set by entering a value into its cut-off box. Note. Display filtering only affects the display of the signal traces. Recorded signal data points and measurements remain unchanged.
 
 <img width="388" height="79" alt="Image" src="https://github.com/user-attachments/assets/a347f838-d913-4c7b-a0ce-901c641f3abb" />
+
+## Making a Recording
+
+To make a recording of the incoming signal:
+
+1. Create a new file to hold the recorded data by selecting **File > New Data File** to open the New Data File dialog box. Select the disk and folder into which the file is to be placed and enter the name of the file in the **File name** box. (WinEDR data file names have the extension ".edr")
+
+2. Enter the number of analog channels to be acquired in the **No. Channels** box.
+
+3. Enter the time interval between samples in the **Sampling Interval** box.
+
+4. Select **Continuous** for continuous recording until the **Stop** button is pressed OR select the **Duration** option and enter the required duration of the recording into the **Duration** box and the number of independent sweeps in the **No. Sweeps box**. Select the **New File Per Sweep** option to save each sweep into a separate data file.
+
+5. [Optional] Enter the cell holding potential or current to be used during the recording in the AO 0 Holding Level box.
+
+6. [Optional] Select a stimulus protocol from the Stimulator list.
+
+7. Enter a line of text identifying the purpose of the recording in the **Ident** box. 
+
+8. Set the trigger mode to **Free Run** if the recording is to start immediately or **External Trigger** if it is to be triggered by an external signal (see 6.1 below for details).
+
+9. Start recording, by clicking the **Record** button.
+
+10. If you want to stop recording in Continuous mode or before the preset duration has been acquired, click the **Stop** button.
+
 
 
