@@ -48,6 +48,8 @@ The analog output channel(s) to which the test pulse is applied is indicated in 
 **Current and voltage readouts**
 
 A readout of the cell membrane holding current and voltage, and test pulse amplitude, appears at the bottom of the monitor window. 
+
+
 Clicking the Save to Log button saves the current Pipette or Cell readings to the log file.
 During initial formation of a giga-seal, the Pipette option displays pipette resistance, computed from 
 
