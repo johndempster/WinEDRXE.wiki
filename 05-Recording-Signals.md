@@ -85,15 +85,18 @@ To make a recording of signals from your experiment, select **Record > Record to
 
 to open the recording window. The display area of the screen acts like a digital oscilloscope, displaying live traces of the incoming analogue signals. 
 
+<img width="888" height="917" alt="Image" src="https://github.com/user-attachments/assets/8d209720-fe52-4f3f-91b1-5fa6d4bbf729" />
 
-The Signal Level box provides a readout of the signal level on each input channel. The duration of the live display window can be adjusted using the Display slider bar at the bottom right of the screen or by entering a duration in the Display Duration box.
- 
-The vertical magnification for each channel can be expanded to a selected region by moving the mouse to the upper limit of the region, pressing the left mouse button, drawing a rectangle to indicate the region and releasing the mouse button. The vertical magnification can also be adjusted using the  + -  buttons at the right edge of each plot.
+The Signal Level box provides a readout of the signal level on each input channel. The duration of the live display window can be adjusted using the Display slider bar at the bottom right of the screen or by entering a duration in the **Display Duration** box.
 
-Individual channels can be added/removed from the display by clicking the    button at the left edge of each channel. The vertical area of the display devoted to each channel can be adjusted by dragging the top/left edge of each channel Y axis up or down.
+The vertical magnification for each channel can be expanded to a selected region by moving the mouse to the upper limit of the region, pressing the left mouse button, drawing a rectangle to indicate the region and releasing the mouse button. The vertical magnification can also be adjusted using the  **[+] [-]**  buttons at the right edge of each plot.
+
+Individual channels can be added/removed from the display by ticking/unticking the check box at the left edge of each channel. The vertical area of the display devoted to each channel can be adjusted by dragging the top/left edge of each channel Y axis up or down.
 
 **Low & High Pass Display Filters**
 
 Low- and high-pass filtering can be applied to the displayed trace by ticking the Low Pass or High Pass Display Filter options. The half-power cut-off frequency of each filter can be set by entering a value into its cut-off box. Note. Display filtering only affects the display of the signal traces. Recorded signal data points and measurements remain unchanged.
+
+<img width="388" height="79" alt="Image" src="https://github.com/user-attachments/assets/a347f838-d913-4c7b-a0ce-901c641f3abb" />
 
 
