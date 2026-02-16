@@ -60,16 +60,14 @@ where Vpulse and Ipulse are the steady-state voltage and current pulse amplitu
 
 The **Cell (G)** page displays the cell membrane conductance, Gm, capacity, Cm, and access conductance, Ga, and the **Cell (R)** page displays the cell membrane resistance, Rm, (1/Gm) capacity, Cm, and access resistance, Ra, (1/Ga). Gm, Cm, and Ga are computed from 
 
-Ga = I0 / Vpulse
+Ga = Iinit / Vpulse
 
 Gm = Ipulse / ( Vpulse - Ipulse / Ga )
 
 Cm = Tau x ( Ga + Gm )
 
-where **I0** is the initial current at the start of the capacity transient and **Tau** is the exponential time constant of decay of the capacitance current (See Gillis, 1995, for details). The **Ga estimate from** options determines how I0 is estimated - **Peak:** I0 is estimated from the peak current of the capacity transient. **Exp. Amp.:** I0 is estimated from amplitude of the fitted exponential at the start of the voltage step.
+where **Iinit** is the initial current at the start of the capacity transient and **Tau** is the exponential time constant of decay of the capacitance current (See Gillis, 1995, for details). The **Ga estimate from** options determines how Iinit is estimated - **Peak:** Iinit is estimated from the peak current of the capacity transient. **Exp. Amp.:** Iinit is estimated from amplitude of the fitted exponential at the start of the voltage step.
 Note. If Ga, Gm and Cm are to be estimated correctly, the patch clamp’s pipette series resistance compensation and capacity current cancellation features must be turned off.
-
-
 
 The **Sweeps Averaged** setting determines the number of test pulse sweeps averaged to calculate the displayed pipette and cell parameters (Rpipette, Rm, Gm, Cm, Ra, Ga) . Values can range from 1 (no averaging) to 10 (averaging of the 10 most recent test pulses). Click the **Reset Avg.** button to manually reset the averaging counter.
 
