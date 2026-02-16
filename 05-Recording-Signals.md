@@ -39,17 +39,14 @@ The amplifier gain (current channel gain in voltage-clamp mode, voltage channel 
 
 **Test Pulses**
 
+You can control the holding voltage applied to the cell and the amplitude and duration of a test voltage pulse by selecting one of three available test pulses (Pulse #1, #2, #3). The size of each pulse type is set by entering an appropriate value for holding voltage and pulse amplitude into the **Holding voltage** or **Amplitude** box for each pulse. The width of the pulse is defined by the **Pulse width** box. You can switch between pulses by pressing the function key associated with each pulse (Pulse #1 = F3, Pulse #1 = F4, Pulse #1 = F5).
 
+<img width="201" height="375" alt="Image" src="https://github.com/user-attachments/assets/4d3d5ffb-e151-400b-a0a9-bbdeb842ab0d" />
 
+The analog output channel(s) to which the test pulse is applied is indicated in the **Send Pulse To** list of check boxes. Selecting an amplifier in the Amplifier selection box, automatically selects the output channel connected to the amplifier stimulus command input. The test pulse output can be routed to a different output channel (or to additional channels) by ticking the required channels.
 
-The analog output channel(s) to which the test pulse is applied is indicated in the Send Pulse To list of check boxes. Selecting an amplifier in the Amplifier selection box, automatically selects the output channel connected to the amplifier stimulus command input. The test pulse output can be routed to a different output channel (or to additional channels) by ticking the required channels.
-Cell holding voltage and test pulses
-You can control the holding voltage applied to the cell and the amplitude and duration of a test voltage pulse by selecting one of three available test pulses (Pulse #1, #2, #3).
-The size of each pulse type is set by entering an appropriate value for holding voltage and pulse amplitude into the Holding voltage or Amplitude box for each pulse.
-The width of the pulse is defined by the Pulse width box. 
-You can switch between pulses by pressing the function key associated with each pulse (Pulse #1 = F3, Pulse #1 = F4, Pulse #1 = F5).
+**Current and voltage readouts**
 
-Current and voltage readouts
 A readout of the cell membrane holding current and voltage, and test pulse amplitude, appears at the bottom of the monitor window. 
 Clicking the Save to Log button saves the current Pipette or Cell readings to the log file.
 During initial formation of a giga-seal, the Pipette option displays pipette resistance, computed from 
