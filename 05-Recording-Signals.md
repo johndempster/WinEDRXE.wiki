@@ -141,6 +141,8 @@ A wide variety of stimulus voltage or current waveforms can be generated on anal
 
 To generate a stimulus waveform, select a stimulus protocol from the Stimulator list and click the **Start** button. Clicking the **Stop** button terminates the stimulus and returns the analog outputs to the holding levels. To start the stimulus protocol automatically when the **Record** button is pressed, select the **Start on Record** option.
 
+<img width="186" height="187" alt="Image" src="https://github.com/user-attachments/assets/cd0d0be5-b7e9-45c5-97d8-ffc9c100c581" />
+
 The holding voltages applied to analog outputs can be changed by entering a new voltage then pressing the Enter key. (Note. Stimulus voltages waveforms generated during a voltage protocol are added to the existing holding voltages.)
 
 Stimulus protocols can consist of a series of one or more pulses, incremented in amplitude or duration to create a family of pulses. Complex stimulus waveforms can be produced, including series of rectangular steps, ramps, and digitised analogue signals. Individual protocols can also be linked together to automatically apply a series of different protocols during an experiment. Protocols are created using the Stimulus Protocol Editor and stored as protocol files (*.xml files). 
