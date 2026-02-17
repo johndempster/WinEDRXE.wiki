@@ -115,7 +115,7 @@ To make a recording of the incoming signal:
 
 7. Enter a line of text identifying the purpose of the recording in the **Ident** box. 
 
-8. Set the trigger mode to **Free Run** if the recording is to start immediately or **External Trigger** if it is to be triggered by an external signal (see 6.1 below for details).
+8. Set the trigger mode to **Free Run** if the recording is to start immediately or **External Trigger** if it is to be triggered by an external signal (see **Trigger Mode** below for details).
 
 9. Start recording, by clicking the **Record** button.
 
@@ -124,6 +124,8 @@ To make a recording of the incoming signal:
 ## Trigger Modes
 
 There are two trigger modes Free Run and External Trigger.
+
+<img width="184" height="122" alt="Image" src="https://github.com/user-attachments/assets/ad72cbf5-3388-4a18-9404-ea90e1f959d4" />
 
 When the trigger mode is set to **Free Run**, recording starts immediately after the **Record** button is pressed and continues until the required recording duration has been acquired. Choose the free run mode for signals, such as single-channel currents, spontaneous synaptic currents or any signal where synchronisation with an external event is is not possible or required. 
 
