@@ -41,7 +41,7 @@ Select the **Protocol** tab page to set the number of steps and repeat period o
 
 ## Stimulus Waveforms
 
-**Rectangular voltage pulse of fixed size**
+### Rectangular voltage pulse of fixed size
 
 <img width="44" height="38" alt="Image" src="https://github.com/user-attachments/assets/4d51de2d-0880-4979-ae61-0877d139efff" /> A pulse, which does not vary in amplitude and duration between records. This element can be used to provide series of stimuli of fixed size or, in combination with other elements, to provide fixed pre-conditioning pulses.
 
