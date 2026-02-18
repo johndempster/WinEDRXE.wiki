@@ -181,7 +181,7 @@ After loading the data, the **No. Points** entry in the parameter tables indica
 
 **Empty digital element**
 
-Empty digital waveform element. Dragging this element on to a digital output list, erases the element it is placed on.
+<img width="33" height="28" alt="Image" src="https://github.com/user-attachments/assets/d1c6690f-3790-4715-894f-146a2eeb6612" /> Empty digital waveform element. Dragging this element on to a digital output list, erases the element it is placed on.
 
 
 **D/A Update Interval**
