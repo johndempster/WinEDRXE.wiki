@@ -2,8 +2,9 @@
 
 To create a stimulus protocol, select **Setup >  Stimulus/Recording Protocol Editor** to open the stimulus editor window.
  
+<img width="1193" height="681" alt="Image" src="https://github.com/user-attachments/assets/6ed589d6-550e-4e9c-bb97-ad16d468e02a" />
 
-Up to 4 voltage waveform output channels (AO0-AO3) are available and 8 TTL digital pulse channels (DO0-DO7). A diagram of the output waveforms appears in the Waveform display box.
+Depending upon the digitiser unit in use, up to 4 voltage waveform output channels (AO0-AO3) are available and 8 TTL digital pulse channels (DO0-DO7). A diagram of the output waveforms appears in the Waveform display box.
  
 To create a stimulus protocol, click the **New Protocol** button to create a blank protocol.
 
@@ -14,8 +15,15 @@ For each AO channel defined, select the type of stimulus (Voltage or Current) an
 
 **Digital Outputs (DO):** Select the number of digital output channels to be used in the digital outputs **No. Channels** list.
 
-(Note, during execution of a stimulus protocol, the analog and digital holding levels override the default holding levels set in the Seal Test or Default Settings windows).
+## Adding Waveforms
 
+Select the **Stimulus** page to add stimulus waveforms to the analog or digital output channels.
+
+
+
+Waveforms are constructed by dragging waveform step and ramp elements from the **Toolbox** and dropping them into the selected voltage channel (AO 0 - AO 4) or digital (DO 0 – DO 7) output list. A plot of the resulting stimulus protocol for each output channel is shown in the protocol display panel.
+A stimulus waveform on each output channel can consist of up 10 separate elements. The amplitude and duration for each element is defined in its parameters table which can be made to appear by clicking on the element.
+ 
 ## Protocol Settings
 
 Select the **Protocol** tab page to set the number of steps and repeat period of the protocol.
@@ -30,15 +38,6 @@ Select the **Protocol** tab page to set the number of steps and repeat period o
 
 **Link to next protocol:** Select the **Link to next protocol** option to load the specified protocol on completion of the current one.
 
-## Adding Waveforms
-
-Select the **Stimulus** page to add stimulus waveforms to the analog or digital output channels.
-
-
-
-Waveforms are constructed by dragging waveform step and ramp elements from the **Toolbox** and dropping them into the selected voltage channel (AO 0 - AO 4) or digital (DO 0 – DO 7) output list. A plot of the resulting stimulus protocol for each output channel is shown in the protocol display panel.
-A stimulus waveform on each output channel can consist of up 10 separate elements. The amplitude and duration for each element is defined in its parameters table which can be made to appear by clicking on the element.
- 
 
 
 
