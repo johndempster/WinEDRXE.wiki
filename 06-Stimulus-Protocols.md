@@ -206,9 +206,9 @@ The folder used to store protocols can be changed by clicking the **Set Protocol
 
 The default output settings panel sets the default analog and digital output holding levels when a stimulus protocol is NOT in progress.
 
-Select **Setup > Default Output Settings to open the Default Output Settings control panel
+Select **Setup > Default Output Settings** to open the Default Output Settings control panel
 
-
+<img width="317" height="233" alt="Image" src="https://github.com/user-attachments/assets/f513eb8a-3c0e-4ec3-9c60-cb26c7e8fca1" />
 
 **Analog Output Holding Levels:**  Sets the default holding level for the analog outputs. (Note. When an amplifier is defined, the default holding level for the command output of that amplifier can also be set by changing the holding level in the Pipette Seal Test window.)
 
