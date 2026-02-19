@@ -194,6 +194,28 @@ The interval is normally set to Recording Duration/No. Samples, (see Recording S
 
 To keep the D/A update interval fixed at a specified value, enter the update interval into the **D/A Update Interval** box, and tick the **Fix Interval** option. (Note. If the laboratory interface cannot support this D/A update rate it will be adjusted to the minimum possible update interval for the interface.)
 
+## Saving/Loading Protocols
+
+When you have created a stimulus protocol, you can save it to a protocol file by clicking the **Save Protocol As** button to open the **Save Stimulus Protocol** dialog box and assigning the protocol a file name. Stimulus protocols are stored as files with .XML file extensions, in the directory, C:\Users\Public\Documents\WinEDR\stim
+
+Protocol files can be re-loaded for editing, by clicking the **Open Protocol** button, and selecting a protocol file from the list presented in the **Load Stimulus Protocol** dialog box.
+
+The folder used to store protocols can be changed by clicking the **Set Protocol Folder** button to open the protocol folder selection dialog box, clicking on a a folder, then clicking the **Open** button.
+
+## Default Output Settings
+
+The default output settings panel sets the default analog and digital output holding levels when a stimulus protocol is NOT in progress.
+
+Select **Setup > Default Output Settings to open the Default Output Settings control panel
+
+
+
+**Analog Output Holding Levels:**  Sets the default holding level for the analog outputs. (Note. When an amplifier is defined, the default holding level for the command output of that amplifier can also be set by changing the holding level in the Pipette Seal Test window.)
+
+**Digital Outputs:**  Selecting the appropriate On/Off switch, sets the default voltage levels (ON=5V, OFF=0V) to be output on the digital output lines.
+Click the **Apply** button to apply the settings to the outputs.
+
+
 
 
 
