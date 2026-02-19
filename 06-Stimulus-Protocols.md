@@ -149,7 +149,7 @@ After loading the data, the **No. Points** entry in the parameter tables indica
 
 **Duration:** Pulse duration.
 
-### Family of digital pulses (varying duration)**
+### Family of digital pulses (varying duration)
 
 
 <img width="41" height="30" alt="Image" src="https://github.com/user-attachments/assets/748b418b-2e60-4f7c-b8db-1fa45d1ec6fd" /> A digital pulse whose duration is automatically incremented between recording sweeps
@@ -192,7 +192,7 @@ The D/A Update Interval box displays the D/A converter update interval to be use
 
 The interval is normally set to Recording Duration/No. Samples, (see Recording Settings) but may be greater than this if the laboratory interface cannot support this D/A update rate, or less if short duration pulses exist within the protocol. If digitised analog waveform elements exist within the protocol, the update interval is set to to the D/A update interval for these waveforms.
 
-To keep the D/A update interval fixed at a specified value, enter the update interval into the D/A Update Interval box, and tick the Fix Interval option. (Note. If the laboratory interface cannot support this D/A update rate it will be adjusted to the minimum possible update interval for the interface.)
+To keep the D/A update interval fixed at a specified value, enter the update interval into the **D/A Update Interval** box, and tick the **Fix Interval** option. (Note. If the laboratory interface cannot support this D/A update rate it will be adjusted to the minimum possible update interval for the interface.)
 
 
 
