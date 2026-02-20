@@ -170,6 +170,67 @@ The names of data files created or loaded, comments entered, stimulus programs u
  
 Additional notes can be added to the log file by entering text into the **Add Note** box and clicking the **Add** button.
 
+## Amplifier Gain
+
+The amplifier gain (current channel gain in voltage-clamp mode, voltage channel gain in current-clamp mode) is indicated in the Amplifier Gain/Mode box. When gain telegraphs are operational these indicate the actual state of the amplifier. When telegraph information is not available the current gain setting is entered here by the user.(See Amplifiers)
+
+## Special Modes
+
+WinEDR has a number of special features for processing of FURA-2 fluorescence, cell capacity and real-time event frequency. In these modes of operation certain input channels are computed on-line from the others. To define the input channels and computed results channels click the Config button to open Computed Channels configuration dialog box.
+
+### Cell Fluorescence
+
+In cell fluorescence mode, activated by ticking the Fluorescence option, intracellular ion concentration can be computed from the ratio of two input channels. Four channels are required, two fluorescent input channels, the computed ratio of these two channels, and computed ion concentration.
+
+
+
+To configure a ratio and (optional) ion concentration calculation:
+
+1. Select the input channels to be ratio-ed from the numerator and denominator channel lists in the Input channels box.
+
+Select the channel to contain the computed ratio  from the list in the Ratio Channel box and define the upper limit of the computed ratio range in the Display Range field. Tick the box beside the channel list to enable the computation.
+
+2. If the the ionic concentration is to be computed, select the channel to contain the concentration from the list in the Ion Conc. Channel box and define the upper limit of the range in the Display Range field. Tick the box beside the channel to enable the concentration computation. 
+
+Enter the name of the ion being monitored, the concentration units (uM,mM,M) and the R.Max, R.Min and K.Eff ratio fluophore calibration values into the the Ion Conc. Equation fields.
+
+### Cell Capacity
+
+In cell capacity mode, activated by ticking the **Capacity** option, real and imaginary admittance signals from a patch clamp with a phase detector can be decoded to produce a continuous measure of cell capacity, membrane and access conductance.
+
+A total of 8 channels are required, four input channels, real admittance (Greal), imaginary admittance (Gimag), membrane current (Im), membrane potential (Vm), 3 computed results channels, membrane conductance (Gm) access conductance (Ga) and membrane capacity (Cm).
+
+### Event Frequency
+
+Selecting the **Event Frequency** special option opens a display window showing the frequency of occurrence of signals from a selected input channel. Signals are detected using a threshold-based event detector which is configured on the Event Frequency page of the Computed Channels dialog box. 
+
+To configure event detection:
+
+1. Select the input channel on which the signals are to be detected from the Detect events on channel list.
+2. Set the threshold which the signal must exceed to be detected in the Detection threshold box 
+3. Set the averaging interval for the threshold baseline level in the Running mean baseline box.
+4. Set the time after detection of an event within which detection is disabled in the Dead time interval box to exceed the duration of a signals to be detected.
+
+The period over which events are counted to produce the event frequency is set by the Count Interval box in the Event Frequency display window.
+
+### Resistance
+
+Selecting the **Resistance** special option opens a display window showing cell resistance or conductance obtained from a voltage test pulse applied to the cell. 
+
+The test pulse properties and the selected current and voltage channels are configured on the Resistance page of the Computed Channels dialog box. 
+
+
+To configure the resistance plot:
+1. Select the input channel on which the current signals are to be detected from the Current channel list.
+2. Select the input channel on which the voltage signals are to be detected from the Voltage channel list.
+3. Set the amplitude of the test pulse in the Amplitude box.
+4. Set the duration of the test pulse in the Duration box.
+5. Set the interval between pulses in the Interval box.
+6. Select the type of plot to be produced from the Plot list. Plots of cell resistance, conductance, steady state pulse current and voltage can be produced.
+
+
+
+
 
 
 
