@@ -147,6 +147,27 @@ The holding voltages applied to analog outputs can be changed by entering a new 
 
 Stimulus protocols can consist of a series of one or more pulses, incremented in amplitude or duration to create a family of pulses. Complex stimulus waveforms can be produced, including series of rectangular steps, ramps, and digitised analogue signals. Individual protocols can also be linked together to automatically apply a series of different protocols during an experiment. Protocols are created using the Stimulus Protocol Editor and stored as protocol files (*.xml files). 
 
+## Ident Line / Comments
+
+A line of of text identifying the purpose of the recording can be entered into the **Ident** box at the top of the recording window. This line is stored in the data file. When the Return key is pressed the contents of the line is written to the log file.
+
+
+
+Short tags (up to 8 characters) can be associated with each record by entering text into the **Marker** box and clicking the **Add** button.
+
+### Log File
+
+A log file of the operations initiated by the user is updated during the course of recording or analysing an experiment. Select **File Inspect Log File to display the experimental log:
+
+
+
+The names of data files created or loaded, comments entered, stimulus programs used, and other events are stored along with the time that the event occurred. The log file can be used like an experimenter's notebook to keep a written record of the experiment. A new log file is opened on a daily basis with a name in the form dd-mm-yy.log and stored in the folder c:\Users\Public/Public Documents\WinEDR .
+ 
+Additional notes can be added to the log file by entering text into the **Add Note** box and clicking the **Add** button.
+
+
+
+
 
 
 
