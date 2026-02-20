@@ -174,6 +174,11 @@ Additional notes can be added to the log file by entering text into the **Add No
 
 The amplifier gain (current channel gain in voltage-clamp mode, voltage channel gain in current-clamp mode) is indicated in the Amplifier Gain/Mode box. When gain telegraphs are operational these indicate the actual state of the amplifier. When telegraph information is not available the current gain setting is entered here by the user.(See Amplifiers)
 
+<img width="187" height="137" alt="Image" src="https://github.com/user-attachments/assets/f7a294d3-fe55-492d-83d5-b54bf317780f" />
+
+
+
+
 ## Special Modes
 
 WinEDR has a number of special features for processing of FURA-2 fluorescence, cell capacity and real-time event frequency. In these modes of operation certain input channels are computed on-line from the others. To define the input channels and computed results channels click the Config button to open Computed Channels configuration dialog box.
@@ -182,7 +187,7 @@ WinEDR has a number of special features for processing of FURA-2 fluorescence, c
 
 In cell fluorescence mode, activated by ticking the Fluorescence option, intracellular ion concentration can be computed from the ratio of two input channels. Four channels are required, two fluorescent input channels, the computed ratio of these two channels, and computed ion concentration.
 
-
+<img width="386" height="392" alt="Image" src="https://github.com/user-attachments/assets/a9f12fff-05d3-4629-b00f-80b81a09ee33" />
 
 To configure a ratio and (optional) ion concentration calculation:
 
@@ -198,11 +203,16 @@ Enter the name of the ion being monitored, the concentration units (uM,mM,M) and
 
 In cell capacity mode, activated by ticking the **Capacity** option, real and imaginary admittance signals from a patch clamp with a phase detector can be decoded to produce a continuous measure of cell capacity, membrane and access conductance.
 
+<img width="384" height="388" alt="Image" src="https://github.com/user-attachments/assets/27ab23bd-e028-48d3-8124-41653a46221d" />
+
+
 A total of 8 channels are required, four input channels, real admittance (Greal), imaginary admittance (Gimag), membrane current (Im), membrane potential (Vm), 3 computed results channels, membrane conductance (Gm) access conductance (Ga) and membrane capacity (Cm).
 
 ### Event Frequency
 
 Selecting the **Event Frequency** special option opens a display window showing the frequency of occurrence of signals from a selected input channel. Signals are detected using a threshold-based event detector which is configured on the Event Frequency page of the Computed Channels dialog box. 
+
+<img width="379" height="385" alt="Image" src="https://github.com/user-attachments/assets/7558109b-05bb-46eb-a30a-8bf752a4b994" />
 
 To configure event detection:
 
@@ -213,9 +223,14 @@ To configure event detection:
 
 The period over which events are counted to produce the event frequency is set by the Count Interval box in the Event Frequency display window.
 
+<img width="970" height="654" alt="Image" src="https://github.com/user-attachments/assets/0199cc87-6b77-4b35-a527-e9049e53748a" />
+
 ### Resistance
 
 Selecting the **Resistance** special option opens a display window showing cell resistance or conductance obtained from a voltage test pulse applied to the cell. 
+
+<img width="380" height="388" alt="Image" src="https://github.com/user-attachments/assets/b22e9fe6-9755-4e64-9ae0-7db6f1516621" />
+
 
 The test pulse properties and the selected current and voltage channels are configured on the Resistance page of the Computed Channels dialog box. 
 
@@ -228,7 +243,7 @@ To configure the resistance plot:
 5. Set the interval between pulses in the Interval box.
 6. Select the type of plot to be produced from the Plot list. Plots of cell resistance, conductance, steady state pulse current and voltage can be produced.
 
-
+<img width="380" height="388" alt="Image" src="https://github.com/user-attachments/assets/d0a1da3a-82c1-48c0-985d-caa8ac778c3e" />
 
 
 
