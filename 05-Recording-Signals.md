@@ -151,17 +151,22 @@ Stimulus protocols can consist of a series of one or more pulses, incremented in
 
 A line of of text identifying the purpose of the recording can be entered into the **Ident** box at the top of the recording window. This line is stored in the data file. When the Return key is pressed the contents of the line is written to the log file.
 
+<img width="449" height="46" alt="Image" src="https://github.com/user-attachments/assets/c052dff8-a178-4833-beea-c3aece9ce1d2" />
+
 
 
 Short tags (up to 8 characters) can be associated with each record by entering text into the **Marker** box and clicking the **Add** button.
+
+<img width="96" height="76" alt="Image" src="https://github.com/user-attachments/assets/9be90b5f-48ec-48d9-a747-651583a85119" />
 
 ### Log File
 
 A log file of the operations initiated by the user is updated during the course of recording or analysing an experiment. Select **File Inspect Log File to display the experimental log:
 
+<img width="545" height="466" alt="Image" src="https://github.com/user-attachments/assets/1447f93c-1ca6-46cb-8f95-20fec3e9b75b" />
 
+The names of data files created or loaded, comments entered, stimulus programs used, and other events are stored along with the time that the event occurred. The log file can be used like an experimenter's notebook to keep a written record of the experiment. A new log file is opened on a daily basis with a name in the form dd-mm-yy.log and stored in the folder **c:\Users\Public\Public Documents\WinEDR**.
 
-The names of data files created or loaded, comments entered, stimulus programs used, and other events are stored along with the time that the event occurred. The log file can be used like an experimenter's notebook to keep a written record of the experiment. A new log file is opened on a daily basis with a name in the form dd-mm-yy.log and stored in the folder c:\Users\Public/Public Documents\WinEDR .
  
 Additional notes can be added to the log file by entering text into the **Add Note** box and clicking the **Add** button.
 
