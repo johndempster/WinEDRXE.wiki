@@ -239,7 +239,8 @@ To configure the resistance plot:
 5. Set the interval between pulses in the **Interval** box.
 6. Select the type of plot to be produced from the **Plot** list. Plots of cell resistance, conductance, steady state pulse current and voltage can be produced.
 
-<img width="1020" height="714" alt="Image" src="https://github.com/user-attachments/assets/269254da-f8d2-4302-a3f8-445747b404fe" />
+<img width="1020" height="714" alt="Image" src="https://github.com/user-attachments/assets/900f2605-c28f-4335-ba21-b1f10b53cd2d" />
+
 
 
 
