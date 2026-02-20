@@ -177,8 +177,6 @@ The amplifier gain (current channel gain in voltage-clamp mode, voltage channel 
 <img width="187" height="137" alt="Image" src="https://github.com/user-attachments/assets/f7a294d3-fe55-492d-83d5-b54bf317780f" />
 
 
-
-
 ## Special Modes
 
 WinEDR has a number of special features for processing of FURA-2 fluorescence, cell capacity and real-time event frequency. In these modes of operation certain input channels are computed on-line from the others. To define the input channels and computed results channels click the Config button to open Computed Channels configuration dialog box.
@@ -191,13 +189,11 @@ In cell fluorescence mode, activated by ticking the Fluorescence option, intrace
 
 To configure a ratio and (optional) ion concentration calculation:
 
-1. Select the input channels to be ratio-ed from the numerator and denominator channel lists in the Input channels box.
+1. Select the input channels to be ratio-ed from the numerator and denominator channel lists in the **Input channels** box.
 
-Select the channel to contain the computed ratio  from the list in the Ratio Channel box and define the upper limit of the computed ratio range in the Display Range field. Tick the box beside the channel list to enable the computation.
+2. Select the channel to contain the computed ratio  from the list in the **Ratio Channel** box and define the upper limit of the computed ratio range in the **Display Range** field. Tick the box beside the channel list to enable the computation.
 
-2. If the the ionic concentration is to be computed, select the channel to contain the concentration from the list in the Ion Conc. Channel box and define the upper limit of the range in the Display Range field. Tick the box beside the channel to enable the concentration computation. 
-
-Enter the name of the ion being monitored, the concentration units (uM,mM,M) and the R.Max, R.Min and K.Eff ratio fluophore calibration values into the the Ion Conc. Equation fields.
+3. If the the ionic concentration is to be computed, select the channel to contain the concentration from the list in the **Ion Conc. Channel** box and define the upper limit of the range in the **Display Range** field. Tick the box beside the channel to enable the concentration computation. Enter the name of the ion being monitored, the concentration units (uM,mM,M) and the **R.Max**, **R.Min** and **K.Eff** ratio fluophore calibration values into the the **Ion Conc. Equation** fields.
 
 ### Cell Capacity
 
@@ -216,12 +212,12 @@ Selecting the **Event Frequency** special option opens a display window showing
 
 To configure event detection:
 
-1. Select the input channel on which the signals are to be detected from the Detect events on channel list.
-2. Set the threshold which the signal must exceed to be detected in the Detection threshold box 
-3. Set the averaging interval for the threshold baseline level in the Running mean baseline box.
-4. Set the time after detection of an event within which detection is disabled in the Dead time interval box to exceed the duration of a signals to be detected.
+1. Select the input channel on which the signals are to be detected from the **Detect events on** channel list.
+2. Set the threshold which the signal must exceed to be detected in the **Detection threshold** box 
+3. Set the averaging interval for the threshold baseline level in the **Running mean** baseline box.
+4. Set the time after detection of an event within which detection is disabled in the **Dead time** interval box to exceed the duration of a signals to be detected.
 
-The period over which events are counted to produce the event frequency is set by the Count Interval box in the Event Frequency display window.
+The period over which events are counted to produce the event frequency is set by the **Count Interval** box in the **Event Frequency** display window.
 
 <img width="970" height="654" alt="Image" src="https://github.com/user-attachments/assets/0199cc87-6b77-4b35-a527-e9049e53748a" />
 
@@ -236,14 +232,14 @@ The test pulse properties and the selected current and voltage channels are conf
 
 
 To configure the resistance plot:
-1. Select the input channel on which the current signals are to be detected from the Current channel list.
-2. Select the input channel on which the voltage signals are to be detected from the Voltage channel list.
-3. Set the amplitude of the test pulse in the Amplitude box.
-4. Set the duration of the test pulse in the Duration box.
-5. Set the interval between pulses in the Interval box.
-6. Select the type of plot to be produced from the Plot list. Plots of cell resistance, conductance, steady state pulse current and voltage can be produced.
+1. Select the input channel on which the current signals are to be detected from the **Current** channel list.
+2. Select the input channel on which the voltage signals are to be detected from the **Voltage** channel list.
+3. Set the amplitude of the test pulse in the **Amplitude** box.
+4. Set the duration of the test pulse in the **Duration** box.
+5. Set the interval between pulses in the **Interval** box.
+6. Select the type of plot to be produced from the **Plot** list. Plots of cell resistance, conductance, steady state pulse current and voltage can be produced.
 
-<img width="380" height="388" alt="Image" src="https://github.com/user-attachments/assets/d0a1da3a-82c1-48c0-985d-caa8ac778c3e" />
+<img width="1020" height="714" alt="Image" src="https://github.com/user-attachments/assets/269254da-f8d2-4302-a3f8-445747b404fe" />
 
 
 
