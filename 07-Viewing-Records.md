@@ -16,6 +16,7 @@ The size of the displayed segment can be increased or decreased in duration by c
 <img width="142" height="41" alt="Image" src="https://github.com/user-attachments/assets/8d9a648f-c63d-42b3-877e-b21d95ddb9d0" />
 
 
+
 **Vertical Magnification**
 
 The vertical magnification of each plot can be expanded by moving the mouse to the upper limit of the region, pressing the left mouse button, drawing a rectangle to indicate the region and releasing the mouse button. 
@@ -26,9 +27,7 @@ The vertical magnification and position of the displayed region within the recor
 
 <img width="32" height="65" alt="Image" src="https://github.com/user-attachments/assets/1ec475ca-493c-4d0d-882d-89c3752ba6ef" />
   
-buttons at the right edge of each plot.
-
-Individual channels can be added/removed from the display by clicking the
+buttons at the right edge of each plot. Individual channels can be added/removed from the display by clicking the
 
 <img width="53" height="29" alt="Image" src="https://github.com/user-attachments/assets/7fc68870-9e2b-4c36-a51f-172151eee558" />
 
