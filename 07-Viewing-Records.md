@@ -42,3 +42,25 @@ or set to an optimal magnification ( signal min - 10% to max + 10%) by selecting
 Low- and high-pass filtering can be applied to the displayed trace by ticking the Low Pass or High Pass Display Filter options. The half-power cut-off frequency of each filter can be set by entering a value into its cut-off box. Note. Display filtering only affects the display of the signal traces. Recorded signal data points and measurements remain unchanged.
 
 <img width="388" height="79" alt="Image" src="https://github.com/user-attachments/assets/326973f0-d704-42e4-ab50-891ff78d1839" />
+
+### Printing Records
+
+To print the recorded signals displayed on the screen, select **File > Print** To open the dialog box.
+
+
+
+You can set the size of the plotted record on the printed page, by adjusting the size of the **Page Margins**.
+
+The type face used to print text can be selected from the **Font Name** list and the type size entered into **Font Size**. The thickness of the lines used to draw the signal traces can be set using **Line Thickness**.
+
+Vertical and horizontal calibration bars are added to the plot to indicate the units and scaling of the plotted signals. You can define the size of the bars by entering values into the **Calibration Bars** table.
+
+The position of the zero level for each plotted trace is indicated by a horizontal dotted line. Zero levels can be disabled by un-checking **Show Zero Levels**. Plot labelling can be disabled by un-checking **Show Labels**. The use of colours within the plot can be disabled by un-checking **Use Colour**.
+
+When all plot parameters have been set, click the **OK** button to initiate printing.
+
+### Choosing a Printer
+
+To choose a printer and to select the paper format, select **File > Print Setup** to open the dialog box.
+
+A printer can be selected from the list of currently installed printers. The orientation of the plot on the page can be selected as either portrait or landscape.
