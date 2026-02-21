@@ -4,27 +4,42 @@ To review a recording after it has been acquired and stored in a data file, sele
 
 To display the recorded signal in the compressed view, select **View > Compressed View** to open the Compressed View window. 
 
+<img width="857" height="697" alt="Image" src="https://github.com/user-attachments/assets/2d98ad86-7b11-4366-b228-675eea9994fe" />
+
+
 The display window shows a segment of the recorded signals. The displayed segment can be scrolled through the recorded signals using the display scroll bar or moved to a specific time point within the recorded file by entering a value into the Start Time box and pressing the return key.
+
+<img width="466" height="42" alt="Image" src="https://github.com/user-attachments/assets/306e344b-6f2a-44c7-a126-e5dec7537335" />
 
 The size of the displayed segment can be increased or decreased in duration by clicking the arrow buttons or by entering a specific value and pressing the return key.
 
+<img width="142" height="41" alt="Image" src="https://github.com/user-attachments/assets/8d9a648f-c63d-42b3-877e-b21d95ddb9d0" />
 
-Vertical Magnification
+
+**Vertical Magnification**
+
 The vertical magnification of each plot can be expanded by moving the mouse to the upper limit of the region, pressing the left mouse button, drawing a rectangle to indicate the region and releasing the mouse button. 
 
+<img width="573" height="208" alt="Image" src="https://github.com/user-attachments/assets/f2e504d9-5752-44d0-bbd2-82c44b97e334" />
+
 The vertical magnification and position of the displayed region within the recording can also be adjusted using the
+
+<img width="32" height="65" alt="Image" src="https://github.com/user-attachments/assets/1ec475ca-493c-4d0d-882d-89c3752ba6ef" />
   
 buttons at the right edge of each plot.
+
 Individual channels can be added/removed from the display by clicking the
 
-button at the left edge of each channel. The vertical area of the display devoted to each channel can be adjusted by dragging the top/left edge of each channel Y axis up or down.
-All channels can be set back to minimum magnification by selecting
-View
-Zoom Out (All)
-or set to an optimal magnification ( signal min - 10% to max + 10%) by selecting
-View
-Zoom In (All)
+<img width="53" height="29" alt="Image" src="https://github.com/user-attachments/assets/7fc68870-9e2b-4c36-a51f-172151eee558" />
 
-Low & High Pass Display Filters
+button at the left edge of each channel. The vertical area of the display devoted to each channel can be adjusted by dragging the top/left edge of each channel Y axis up or down.
+
+All channels can be set back to minimum magnification by selecting **View Zoom Out (All)**
+
+or set to an optimal magnification ( signal min - 10% to max + 10%) by selecting **View > Zoom In (All)**
+
+**Low & High Pass Display Filters**
+
 Low- and high-pass filtering can be applied to the displayed trace by ticking the Low Pass or High Pass Display Filter options. The half-power cut-off frequency of each filter can be set by entering a value into its cut-off box. Note. Display filtering only affects the display of the signal traces. Recorded signal data points and measurements remain unchanged.
 
+<img width="388" height="79" alt="Image" src="https://github.com/user-attachments/assets/326973f0-d704-42e4-ab50-891ff78d1839" />
