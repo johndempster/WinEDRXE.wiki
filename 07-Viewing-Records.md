@@ -73,7 +73,7 @@ The displayed signal record(s) can be copied to the Windows clipboard in a varie
 
 ### Copying Data Points
 
-Each signal record consists of an array of digitised sample values. A table of data values for the active display record can be copied to the clipboard by selecting **Edit > Copy Data
+Each signal record consists of an array of digitised sample values. A table of data values for the active display record can be copied to the clipboard by selecting **Edit > Copy Data**
 
 The data is placed on the clipboard as a table, containing the scaled values for each sample in the record, in the measurement units defined for each channel. The table is stored in tab text format, allowing the data to be copied into programs such as spreadsheets and graph plotting packages, using an Edit/Paste command. (Note that due to limitations in the capacity of the Windows clipboard data points may be skipped to keep the size of the copied record within clipboard storage limits.)
 
@@ -81,6 +81,8 @@ The data is placed on the clipboard as a table, containing the scaled values for
 
 The signal record(s) on the display can be copied to the clipboard as a bit mapped image by selecting **Edit > Copy Image**
 to open the dialog box. 
+
+<img width="305" height="327" alt="Image" src="https://github.com/user-attachments/assets/f944860c-81ba-42ac-a35b-61b40ec00bf8" />
 
 The dimensions of the bit map, which will hold the image, can be set using the width and height image size boxes. The more pixels used in the bit map the better the quality of the image. Calibration bars, zero levels and text font, size and line thickness can be set in the same way as for a printed image.
 When the image parameters have been set, click the **OK** button to copy the image to the clipboard.
