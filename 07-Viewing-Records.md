@@ -47,11 +47,11 @@ Low- and high-pass filtering can be applied to the displayed trace by ticking th
 
 To print the recorded signals displayed on the screen, select **File > Print** To open the dialog box.
 
-
+<img width="303" height="321" alt="Image" src="https://github.com/user-attachments/assets/a2b0141e-7a4a-471a-be65-dffec8963ff2" />
 
 You can set the size of the plotted record on the printed page, by adjusting the size of the **Page Margins**.
 
-The type face used to print text can be selected from the **Font Name** list and the type size entered into **Font Size**. The thickness of the lines used to draw the signal traces can be set using **Line Thickness**.
+The type face used to print text can be selected from the **Font Name** list and the type size entered into **Size**. The thickness of the lines used to draw the signal traces can be set using **Line Width**.
 
 Vertical and horizontal calibration bars are added to the plot to indicate the units and scaling of the plotted signals. You can define the size of the bars by entering values into the **Calibration Bars** table.
 
@@ -62,5 +62,7 @@ When all plot parameters have been set, click the **OK** button to initiate pri
 ### Choosing a Printer
 
 To choose a printer and to select the paper format, select **File > Print Setup** to open the dialog box.
+
+<img width="455" height="329" alt="Image" src="https://github.com/user-attachments/assets/b87d0312-6908-4eac-b092-e44d7ff10e53" />
 
 A printer can be selected from the list of currently installed printers. The orientation of the plot on the page can be selected as either portrait or landscape.
