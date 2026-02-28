@@ -47,24 +47,28 @@ Low- and high-pass filtering can be applied to the displayed trace by ticking th
 
 To view a section of a selected channel within the digitised recording as a series of sequential records on a page, select **View > Page View** to open the window. 
 
+<img width="835" height="592" alt="Image" src="https://github.com/user-attachments/assets/755cf200-48c5-4386-80f3-0d8a4d616e95" />
+
+
+
 One channel of the digitised recording is displayed (uncompressed) as a sequence of lines within the display window. Dragging the scroll bar at the bottom of the display shifts the display forwards and backwards throughout the recording, one line at a time. 
 
 The starting time of the displayed sequence of lines within the recording is indicated in the **Start At** field. (Note. Entering a value into **Start At** moves the sequence immediately to that time.)
 
 The channel on display (if there is more than one in the recording) can be changed using the channel selection list 
 
-The number of lines (1-16) per page can be set using **Lines/Page** field and the number of sample points per line using the **Points/Line** field. (A maximum of 32768 samples can be displayed per page which limits the number of points per line to 32768/No. Lines).
+The number of lines (1-16) per page can be set using **Lines/Page** field and the duration of each line using the **LIne Duration** field. (A maximum of 32768 samples can be displayed per page which limits the number of points per line to 32768/No. Lines).
 
-Tick **Show Line Times** to display the time at which each line occurs within the recording at the beginning of each line.
-Tick **Show Zero Levels** to display the signal zero level as a horizontal dotted line on each line.
+Tick **Show Line Times** to display the time at which each line occurs within the recording at the beginning of each line. Tick **Show Zero Levels** to display the signal zero level as a horizontal dotted line on each line.
 
 **Vertical Magnification**
 
 The vertical magnification of each line can be expanded by moving the mouse to the upper limit of the region, pressing the left mouse button, drawing a rectangle to indicate the region and releasing the mouse button. 
 
+<img width="647" height="86" alt="Image" src="https://github.com/user-attachments/assets/05d8e9b0-cad2-459d-91fa-6df5812333fe" />
+
 The vertical magnification and position of each line within the recording can also be adjusted using the
-  
-buttons at the right edge of each plot.
+  <img width="32" height="65" alt="Image" src="https://github.com/user-attachments/assets/a31fce50-a360-4f89-a10f-07cb43150a3a" /> buttons at the right edge of each plot.
 
 ### Printing Records
 
