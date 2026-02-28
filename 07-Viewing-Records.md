@@ -122,6 +122,8 @@ The data points of the displayed signal record(s) can be saved to a CSV (comma s
 
 Errors and artefacts in the signal data stored in the file can be corrected using the Edit Signals dialog box.
 
+<img width="765" height="797" alt="Image" src="https://github.com/user-attachments/assets/c49bb25a-f575-4820-a7f1-0509e6d8e1a9" />
+
 ### Deleting Artefacts
 
 To delete a period containing an artefact, error or interference in the signal:
