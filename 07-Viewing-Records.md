@@ -43,6 +43,29 @@ Low- and high-pass filtering can be applied to the displayed trace by ticking th
 
 <img width="388" height="79" alt="Image" src="https://github.com/user-attachments/assets/326973f0-d704-42e4-ab50-891ff78d1839" />
 
+## Page View
+
+To view a section of a selected channel within the digitised recording as a series of sequential records on a page, select **View > Page View** to open the window. 
+
+One channel of the digitised recording is displayed (uncompressed) as a sequence of lines within the display window. Dragging the scroll bar at the bottom of the display shifts the display forwards and backwards throughout the recording, one line at a time. 
+
+The starting time of the displayed sequence of lines within the recording is indicated in the **Start At** field. (Note. Entering a value into **Start At** moves the sequence immediately to that time.)
+
+The channel on display (if there is more than one in the recording) can be changed using the channel selection list 
+
+The number of lines (1-16) per page can be set using **Lines/Page** field and the number of sample points per line using the **Points/Line** field. (A maximum of 32768 samples can be displayed per page which limits the number of points per line to 32768/No. Lines).
+
+Tick **Show Line Times** to display the time at which each line occurs within the recording at the beginning of each line.
+Tick **Show Zero Levels** to display the signal zero level as a horizontal dotted line on each line.
+
+**Vertical Magnification**
+
+The vertical magnification of each line can be expanded by moving the mouse to the upper limit of the region, pressing the left mouse button, drawing a rectangle to indicate the region and releasing the mouse button. 
+
+The vertical magnification and position of each line within the recording can also be adjusted using the
+  
+buttons at the right edge of each plot.
+
 ### Printing Records
 
 To print the recorded signals displayed on the screen, select **File > Print** To open the dialog box.
@@ -86,3 +109,9 @@ to open the dialog box.
 
 The dimensions of the bit map, which will hold the image, can be set using the width and height image size boxes. The more pixels used in the bit map the better the quality of the image. Calibration bars, zero levels and text font, size and line thickness can be set in the same way as for a printed image.
 When the image parameters have been set, click the **OK** button to copy the image to the clipboard.
+
+### Saving Data to File
+
+The data points of the displayed signal record(s) can be saved to a CSV (comma separated variable) format text file by selecting **Edit > Save Data To File** and entering a file name.
+
+
