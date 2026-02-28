@@ -94,7 +94,7 @@ To choose a printer and to select the paper format, select **File > Print Setup*
 
 A printer can be selected from the list of currently installed printers. The orientation of the plot on the page can be selected as either portrait or landscape.
 
-## Copying Records
+### Copying Records
 
 The displayed signal record(s) can be copied to the Windows clipboard in a variety of formats – a data table, an image, a WinEDR data record
 
