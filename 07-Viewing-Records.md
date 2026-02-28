@@ -118,4 +118,29 @@ When the image parameters have been set, click the **OK** button to copy the ima
 
 The data points of the displayed signal record(s) can be saved to a CSV (comma separated variable) format text file by selecting **Edit > Save Data To File** and entering a file name.
 
+## Editing Signal Data
+
+Errors and artefacts in the signal data stored in the file can be corrected using the Edit Signals dialog box.
+
+### Deleting Artefacts
+
+To delete a period containing an artefact, error or interference in the signal:
+
+1. Move the readout cursor in View Recording window to the starting point of the segment data to be deleted.
+2. Select **Edit > Edit Signals** to open the Edit Signal Data dialog box.
+3. Select the **Delete Block** option and enter the size of the block to be deleted in seconds.
+4. Click **Edit Data** to delete the block. The signal data within the selected block is overwritten with the zero level for each channel.
+
+### Re-aligning Signal Channels.
+
+If the channel data within a multi-channel data file has become misaligned (e.g. by a sample being missed during data collection) the signal data can be re-aligned with the channels.
+ 
+1. Move the readout cursorS in View Recording window to the starting point at which channels are to be realigned.
+2. Select **Edit > Edit Signals** to open the Edit Signal Data dialog box.
+3. Select the **Shift Channels** option and enter by how many steps each channel is to be shifted. 
+4. Click **Edit Data** to re-align the channel data. Channels are re-aligned from the starting point up to the end of the file.
+
+Note. A backup copy of the original (unedited) signal data is made before editing begins. It can be restored if necessary by clicking **Restore Backup**.
+ 
+
 
