@@ -2,6 +2,8 @@ WinEDR’s event detection module can be used to locate individual transient sig
 
 To scan a recording for signals, select **Analysis > Detect Events** to open the Event Detection module. 
 
+<img width="732" height="664" alt="Image" src="https://github.com/user-attachments/assets/a4a7b8da-6075-416c-8e90-61e3eb3ab335" />
+
 
 The module is split into 5 pages
 
@@ -17,7 +19,13 @@ To detect events within a continuous record, select the **Detect Events** page.
 
 **Threshold:** The amplitude threshold method uses a baseline-tracking amplitude threshold algorithm, the detection criteria being that the signal exceeds the threshold level for more than a predetermined period of time. The signal baseline level is computed from a running average used to automatically adjust the threshold for slow changes in baseline level.
 
-**Rate of rise:** The rate of rise method uses a signal detection criterion based upon the signal rate of change computed using a 5-point Savitsky-Golay differentiation algorithm. 
+<img width="209" height="200" alt="Image" src="https://github.com/user-attachments/assets/50ee9498-2eae-419a-8dd9-a4abab9ff1a2" />
+
+Set the level which the signal detection criterion has to cross for an event to be detected in the **Amplitude** field  (or adjust the threshold cursor in the Det. Criterion display). (Note. The **Set to S.D. x** button can be used to set the amplitude threshold to a fixed multiple (positive or negative) of the standard deviation computed from the displayed signal. Select a section of recording containing no events when using this feature.). 
+
+**Rate of Rise:** The rate of rise method uses a signal detection criterion based upon the signal rate of change computed using a 5-point Savitsky-Golay differentiation algorithm. 
+
+<img width="209" height="204" alt="Image" src="https://github.com/user-attachments/assets/3e0f1492-a269-489b-9814-bff9743d71bd" />
 
 **Template:** The template matching method is an implementation of the optimal template matching algorithm developed by Clements & Bekkers (1997) An exponentially decaying waveform template defined by the equation
 
@@ -31,7 +39,6 @@ To scan a segment of the continuous digitised recording for event:
 
 2. Select the event detection method:  Amplitude, Rate of rise or Template.
 
-**Amplitude mode:** Set the level which the signal detection criterion has to cross for an event to be detected in the **Amplitude** field  (or adjust the threshold cursor in the Det. Criterion display). (Note. The **Set to S.D. x** button can be used to set the amplitude threshold to a fixed multiple (positive or negative) of the standard deviation computed from the displayed signal. Select a section of recording containing no events when using this feature.). 
 
 Set the period of time which the signal has to remain above the amplitude threshold before detection is accepted in the **Time** field. Set the period of time over which the baseline tracking average is computed in the Baseline Tracking **Avg. Interval** field. (The smaller the time period, the faster the tracking rate of the baseline.). Baseline tracking can be disabled by un-selecting the **Enable Tracking** option
 
