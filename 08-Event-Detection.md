@@ -70,9 +70,9 @@ After a list of detected events has been created, each event can be inspected on
 <img width="833" height="894" alt="Image" src="https://github.com/user-attachments/assets/5801b5c7-b762-4565-a948-32b60904f247" />
 
 
-The detected event is displayed in the upper panel with the detection point displayed as a vertical red line in the lower panel. Each detected event can be selected for display using the event selection scroll bar or by entering the desired event number into the box. 
+The detected event is displayed in the upper panel with the detection point displayed as a vertical red line in the lower panel. The displayed signal channel can be selected in the **Channel** list and each detected event can be selected for display using the event selection scroll bar or by entering the desired event number into the box. 
 
-<img width="222" height="66" alt="Image" src="https://github.com/user-attachments/assets/cc2aa880-5007-426d-8772-82b8cc801e2c" />
+<img width="235" height="117" alt="Image" src="https://github.com/user-attachments/assets/70433936-310c-4b73-b5b4-db929d9fe563" />
 
 Regions before and after the event can be inspected by shifting the display window using the scroll bar at the bottom of the display. The period of time displayed around the detected event can be set by entering a value into the display Width box. The position of the detected event within the display window can be adjusted by setting the Pre-detection percentage. 
 
