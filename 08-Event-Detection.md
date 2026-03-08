@@ -79,3 +79,39 @@ Regions before and after the event can be inspected by shifting the display wind
 <img width="298" height="33" alt="Image" src="https://github.com/user-attachments/assets/aedc1221-b50b-452b-a66f-e7b3d463366d" />
 
 Note. When measurements are being made, the display width should be adjusted to display one event only.
+
+### Event Analysis
+
+The **Event Analysis** box displays a set of waveform measurements, computed by analysing the signal waveform within the display window. The following options configure the waveform analysis:
+
+**Analysis Region:** The pair of vertical cursors (a0 and a1) define the region within the event display window containing the waveform to be analysed. This region should be adjusted to exclude stimulus artefacts from the waveform analysis.
+
+**Event Polarity:** Set the **Polarity** option to determine whether the signals are to be treated as positive- or negative-going waveforms.
+
+**Baseline Level:** Select the **At Start** option to use the average of a series of sample points at the start of the event detection window as the baseline level for relative amplitude measurements or the **At Event** option to use a block of points immediately preceding the event. The number of samples to be averaged is defined by **Pnts Avgd.**. To shift the points used to compute the zero level away from the start or event, enter a non-zero number of points in **Gap**. 
+
+Select the **Subt. Baseline Trend** option to subtract any upward or downward trends caused by drifting of the baseline on which the detected signals are superimposed. (A cubic spline interpolation between signal baseline estimates obtained from the average of 10 samples immediately preceding each event is subtracted from the each event waveform.
+
+**T(X) Decay Time:** Select **% Peak** to measure the time to decay by a percentage of the waveform peak amplitude or **Level** to measure the time to decay to a specific absolute signal  level. Enter the required decay time %/level in **Decay By/To**. Select the Peak **option** to measure the decay from the peak of the signal, the **50% rise** option to measure from the mid-point of the signal rising phase, or the **a0 cursor** option to measure from the position of the a0 cursor.
+
+Measurements include:
+
+• Detected At: The time at which the event was detected.
+
+• Peak (rel): The peak amplitude (positive or negative depending upon the setting of the Polarity option) of the event relative to the pre-signal baseline (within the region defined by the (a0-a1) analysis cursors).
+
+• Peak (abs): The peak amplitude (positive or negative depending upon the setting of the Polarity option) of the event (relative to the channel zero level defined by the (green or red) horizontal cursor).
+
+• Area: The integral of the event waveform within the region defined by the (a0-a1) analysis cursors.
+
+• Baseline: The absolute level ((relative to the channel zero level) of the pre-event signal. 
+
+• T(rise): The 10%-90% rise time of the event.
+
+• T(X): The time to decay by a user set percentage (0-100%) of the peak value or to a specified absolute signal level.
+
+• Tau(decay): The time constant of exponential decay.
+
+• Duration: The total duration of the signal from 10% of the rising phase till it decays by 90%.
+
+
