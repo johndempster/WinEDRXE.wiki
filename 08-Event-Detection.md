@@ -67,8 +67,15 @@ Set the level which the signal detection criterion has to cross for an event to 
 
 After a list of detected events has been created, each event can be inspected on the  Review/Edit Events page. 
 
+<img width="833" height="894" alt="Image" src="https://github.com/user-attachments/assets/5801b5c7-b762-4565-a948-32b60904f247" />
+
+
 The detected event is displayed in the upper panel with the detection point displayed as a vertical red line in the lower panel. Each detected event can be selected for display using the event selection scroll bar or by entering the desired event number into the box. 
 
+<img width="222" height="66" alt="Image" src="https://github.com/user-attachments/assets/cc2aa880-5007-426d-8772-82b8cc801e2c" />
+
 Regions before and after the event can be inspected by shifting the display window using the scroll bar at the bottom of the display. The period of time displayed around the detected event can be set by entering a value into the display Width box. The position of the detected event within the display window can be adjusted by setting the Pre-detection percentage. 
+
+<img width="298" height="33" alt="Image" src="https://github.com/user-attachments/assets/aedc1221-b50b-452b-a66f-e7b3d463366d" />
 
 Note. When measurements are being made, the display width should be adjusted to display one event only.
